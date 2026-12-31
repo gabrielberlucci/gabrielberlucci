@@ -17,9 +17,9 @@ $ cat stack.txt
 antigravity
 
 $ ls ~/repos
-├── aurelia/            java         [vibe]  github.com/gabrielberlucci/Aurelia
-├── trace/              mini erp     [hand]  github.com/gabrielberlucci/trace
-└── node-task-manager/  sys monitor  [hand]  github.com/gabrielberlucci/node-task-manager</code></pre>
+├── aurelia/            java         [vibe]  gabrielberlucci/Aurelia
+├── trace/              mini erp     [hand]  gabrielberlucci/trace
+└── node-task-manager/  sys monitor  [hand]  gabrielberlucci/node-task-manager</code></pre>
     </td>
   </tr>
 </table>
