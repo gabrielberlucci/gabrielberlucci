@@ -4,9 +4,7 @@
 
 </div>
 
----
-
-<table>
+<table width="100%">
   <tr>
     <td width="220" valign="middle" align="center">
       <img src="https://media.tenor.com/V-3M9iQEw-MAAAAM/die-nier.gif" width="200" alt="kaine" />
@@ -16,17 +14,12 @@
 gabriel - 23.
 
 $ cat stack.txt
-antigravity</code></pre>
+antigravity
+
+$ ls ~/repos
+├── aurelia/            java         [vibe]  github.com/gabrielberlucci/Aurelia
+├── trace/              mini erp     [hand]  github.com/gabrielberlucci/trace
+└── node-task-manager/  sys monitor  [hand]  github.com/gabrielberlucci/node-task-manager</code></pre>
     </td>
   </tr>
 </table>
-
----
-
-### `~/repos`
-
-```txt
-├── aurelia/            java         [vibe]     https://github.com/gabrielberlucci/Aurelia
-├── trace/              mini erp     [hand]     https://github.com/gabrielberlucci/trace
-└── node-task-manager/  sys monitor  [hand]     https://github.com/gabrielberlucci/node-task-manager
-```
