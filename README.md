@@ -4,13 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=1600&color=00FF9C&center=true&vCenter=true&width=680&height=48&lines=gabriel+berlucci;we+don't+use+the+C-word+anymore.+it's+a+slur." alt="header" />
-
-<p>
-  <a href="mailto:gaabrielberlucci@gmail.com">
-    <img src="https://img.shields.io/badge/gmail-0d1117?style=flat-square&logo=gmail&logoColor=EA4335" alt="Gmail" />
-  </a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=1600&color=00FF9C&center=true&vCenter=true&width=720&height=48&lines=gabriel+berlucci;we+don't+use+the+C-word+anymore.+it's+a+slur." alt="header" />
 
 </div>
 
